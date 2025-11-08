@@ -1,0 +1,547 @@
+[
+  {
+    "path": "sprite/16x16_empty.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/brick.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/bush1.png",
+    "width": 48,
+    "height": 16
+  },
+  {
+    "path": "sprite/bush2.png",
+    "width": 64,
+    "height": 16
+  },
+  {
+    "path": "sprite/bush3.png",
+    "width": 80,
+    "height": 16
+  },
+  {
+    "path": "sprite/castle.png",
+    "width": 80,
+    "height": 80
+  },
+  {
+    "path": "sprite/castle_firsthalf.png",
+    "width": 48,
+    "height": 80
+  },
+  {
+    "path": "sprite/castle_flag.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/castle_secondhalf.png",
+    "width": 32,
+    "height": 80
+  },
+  {
+    "path": "sprite/cloud1.png",
+    "width": 48,
+    "height": 32
+  },
+  {
+    "path": "sprite/cloud2.png",
+    "width": 64,
+    "height": 32
+  },
+  {
+    "path": "sprite/cloud3.png",
+    "width": 80,
+    "height": 32
+  },
+  {
+    "path": "sprite/cobble.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/flag.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/flagpole.png",
+    "width": 16,
+    "height": 160
+  },
+  {
+    "path": "sprite/mountain_big.png",
+    "width": 80,
+    "height": 48
+  },
+  {
+    "path": "sprite/mountain_small.png",
+    "width": 48,
+    "height": 32
+  },
+  {
+    "path": "sprite/pipe1.png",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "path": "sprite/pipe2.png",
+    "width": 32,
+    "height": 48
+  },
+  {
+    "path": "sprite/pipe3.png",
+    "width": 32,
+    "height": 64
+  },
+  {
+    "path": "sprite/pipebase.png",
+    "width": 32,
+    "height": 16
+  },
+  {
+    "path": "sprite/questionblock1.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/questionblock2.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/questionblock3.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/questionblockactive.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/questionblock_dead.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/smoothblock.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/title_plate.png",
+    "width": 176,
+    "height": 88
+  },
+  {
+    "path": "sprite/trademark.png",
+    "width": 176,
+    "height": 8
+  },
+  {
+    "path": "sprite/wall.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/brickbreak/break_bottom_left.png",
+    "width": 8,
+    "height": 8
+  },
+  {
+    "path": "sprite/brickbreak/break_bottom_right.png",
+    "width": 8,
+    "height": 8
+  },
+  {
+    "path": "sprite/brickbreak/break_top_left.png",
+    "width": 8,
+    "height": 8
+  },
+  {
+    "path": "sprite/brickbreak/break_top_right.png",
+    "width": 8,
+    "height": 8
+  },
+  {
+    "path": "sprite/coin/coin1.png",
+    "width": 8,
+    "height": 16
+  },
+  {
+    "path": "sprite/coin/coin2.png",
+    "width": 8,
+    "height": 16
+  },
+  {
+    "path": "sprite/coin/coin3.png",
+    "width": 8,
+    "height": 16
+  },
+  {
+    "path": "sprite/coin/coin4.png",
+    "width": 8,
+    "height": 16
+  },
+  {
+    "path": "sprite/enemy/goomba/goomba1.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/enemy/goomba/goomba2.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/enemy/goomba/goombaflipped.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/enemy/goomba/goomba_squashed.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/enemy/koopa/shell1.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/enemy/koopa/shell2.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/enemy/koopa/left/koopa1.png",
+    "width": 16,
+    "height": 24
+  },
+  {
+    "path": "sprite/enemy/koopa/left/koopa2.png",
+    "width": 15,
+    "height": 24
+  },
+  {
+    "path": "sprite/enemy/koopa/right/koopa1.png",
+    "width": 16,
+    "height": 24
+  },
+  {
+    "path": "sprite/enemy/koopa/right/koopa2.png",
+    "width": 15,
+    "height": 24
+  },
+  {
+    "path": "sprite/item/flag.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/item/mushroom1.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/item/star/star1.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/item/star/star2.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/item/star/star3.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/item/star/star4.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/mario_dead.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/big/left/climb1_left.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/left/climb2_left.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/left/crouch_left.png",
+    "width": 16,
+    "height": 24
+  },
+  {
+    "path": "sprite/mario/big/left/idle_left.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/left/jump_left.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/left/turning_left.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/left/walk1_left.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/left/walk2_left.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/left/walk3_left.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/right/climb1_right.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/right/climb2_right.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/right/crouch_right.png",
+    "width": 16,
+    "height": 24
+  },
+  {
+    "path": "sprite/mario/big/right/idle_right.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/right/jump_right.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/right/turning_right.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/right/walk1_right.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/right/walk2_right.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/big/right/walk3_right.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/small/left/climb1_left.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/left/climb2_left.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/left/idle_left.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/left/jump_left.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/left/turning_left.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/left/walk1_left.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/left/walk2_left.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/left/walk3_left.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/right/climb1_right.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/right/climb2_right.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/right/idle_right.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/right/jump_right.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/right/turning_right.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/right/walk1_right.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/right/walk2_right.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/small/right/walk3_right.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "path": "sprite/mario/transition/bigmario/left/mario1.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/transition/bigmario/left/mario2.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/transition/bigmario/left/mario3.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/transition/bigmario/right/mario1.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/transition/bigmario/right/mario2.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/mario/transition/bigmario/right/mario3.png",
+    "width": 16,
+    "height": 32
+  },
+  {
+    "path": "sprite/UI/coin/coin1.png",
+    "width": 8,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/coin/coin2.png",
+    "width": 8,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/coin/coin3.png",
+    "width": 8,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/score/score_1.png",
+    "width": 16,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/score/score_10.png",
+    "width": 16,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/score/score_11.png",
+    "width": 16,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/score/score_2.png",
+    "width": 16,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/score/score_3.png",
+    "width": 16,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/score/score_4.png",
+    "width": 16,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/score/score_5.png",
+    "width": 16,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/score/score_6.png",
+    "width": 16,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/score/score_7.png",
+    "width": 16,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/score/score_8.png",
+    "width": 16,
+    "height": 8
+  },
+  {
+    "path": "sprite/UI/score/score_9.png",
+    "width": 16,
+    "height": 8
+  }
+]

@@ -1,0 +1,17 @@
+flagpole steps:
+
+1. flagpull animation[done]
+2. walk to castle animation[done]
+3. victory flag over castle [done]
+4. score counting[done]
+   - pause timer
+   - convert remaining time divided by 60 into scores
+5. similar to playerdeath, blank screen and load next room/level[halfway there]
+
+
+next level steps:
+1. underground level 1-2
+- place update object near player and when first frame run, it runs a cutscene of mario entering pipe
+- draw method of that object becomes an entire gameloop
+
+2. change color pallete

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>platformer</title>
+    <link rel="stylesheet" href="mapmaking.css" />
+  </head>
+
+  <body>
+    <div>
+      <canvas id="myCanvas" width="256" height="240"></canvas>
+      <div class="bottomcanva">
+        <div class="coordcont">
+          <p>coor: <span class="coordinate"></span></p>
+        </div>
+        <div style="display: flex">
+          <button
+            style="width: 55px; padding: 5px; margin-right: 5px"
+            class="undo"
+          >
+            undo
+          </button>
+          <button style="width: 50px; padding: 5px" class="left">left</button>
+          <button style="width: 50px; padding: 5px" class="right">right</button>
+        </div>
+      </div>
+    </div>
+    <div class="selections">
+      <div class="tileselect selectsub">
+        <label for="tileset">tileset: </label>
+        <select name="tileset" id="tileset">
+          <option value="brick.png" selected="selected">brick</option>
+          <option value="cobble.png">cobble</option>
+          <option value="smoothblock.png">smoothblock</option>
+        </select>
+        <br />
+        <label for="tile">select tile</label>
+        <input
+          type="radio"
+          id="tileset"
+          name="selectplacement"
+          value="tile"
+          selected="selected"
+        />
+      </div>
+
+      <div class="objectselect selectsub">
+        <label for="object">object: </label>
+        <select name="object" id="object">
+          <option value="wall">wall</option>
+        </select>
+        <br />
+        <label for="object">select object</label>
+        <input type="radio" id="select" name="selectplacement" value="object" />
+      </div>
+
+      <div class="eraser">
+        <label for="eraser">erase mode</label>
+        <input type="checkbox" name="eraser" id="eraser" />
+      </div>
+
+      <br />
+      <label for="js-input">console</label>
+      <div id="input-container">
+        <textarea
+          name="js-input"
+          id="js-input"
+          rows="1"
+          cols="50"
+          placeholder="Enter JavaScript code here"
+        ></textarea>
+        <button class="execution">Execute</button>
+      </div>
+      <div id="result"></div>
+    </div>
+
+    <script type="module" src="mapmaker.js"></script>
+  </body>
+</html>

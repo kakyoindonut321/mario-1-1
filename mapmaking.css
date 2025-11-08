@@ -1,0 +1,53 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    /* justify-content: center; */
+    height: 100vh;
+    border: 1px solid rgb(228, 214, 214);
+}
+
+.selections {
+    margin: 10px;
+    /* border: 1px solid black; */
+}
+
+.tileselect {
+    height: fit-content;
+    }
+    
+.selectsub {
+    padding: 5px;
+    margin-bottom: 5px;
+    border: 1px solid black;
+}
+
+.bottomcanva {
+    display: flex;
+    justify-content: space-between;
+    width: 512px;
+    border: 1px solid black;
+}
+
+.coordcont {
+    min-width: 200px;
+    border: 1px solid black;}
+
+/* 
+.canvascon {
+    width: 100%;
+    height: 100vh;
+    border: 1px solid black;
+} */
+
+canvas {
+    height: 480px;
+    border: 1px solid black;
+    background: #eee;
+    /* display: block; */
+    /* margin: 0px auto; */
+    image-rendering: pixelated;
+}

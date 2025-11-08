@@ -1,0 +1,10 @@
+so like, there's many problem with this, what I want you to remember is that:
+1. for quick edit you must go to the 1-1.json and for the entities, edit the one's in the 
+objectinit object instead of the higher one, so like players and goombas
+
+2. if you want it to not load from the json, back then I could just toggle it to the transport() 
+but since the loadroom is already integrated inside the Game class, make a new function that acts 
+like loadroom, but takes in the value of transport().
+or maybe transport itself already supplied the bus.js with data?? probably.
+
+3. please address the broken image in the this.sprite in the player, I put on temporary fix 

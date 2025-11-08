@@ -1,0 +1,75 @@
+PROBLEM----------------------------
+UNCERTAIN RANDOM SHIT WHERE WHEN MARIO TRANSITION TO SMALL, DESPITE ALR BEING TP FOR 16 IT SOMETIMES GETS APPLIED AND SOMETIMES IT'S STILL UP
+BUT THE PROBLEM ISN'T THERE, THERE'S SOMETHING MOVING IT UP AGAIN AFTER IT WAS TP'd DOWN 
+
+
+
+
+on the mapmaker, make it a single script instead of module, so that I can have a command feature just like in minecraft, such as filling an area with specific blocks, etc etc
+separate mapmaker into 3, tile, object, entity
+
+
+[DONE ALL]---------------------------------------------------------------------------------------
+gotta fix the order of drawing later, for every instance add property "depth".
+    Insert ALL object into an array with 100 or more value where all drawn Object will be inserted to each 
+        index depending on the depth. In the instance class, if the depth is bigger or smaller than the index (0-100)
+            cap it instead to the min or max value in can be(0-100) 
+
+
+text blurring after 7 letter, solution: loop filltext for each letter [DONE]
+ 
+
+tile: is a drawable wall or tile that will statically stays in it's placed
+object: special tile that have properties
+entity: object with specific functionality incompatible with tile functionality
+
+the problem with the floor teleport lies with the fact that the entire block count as a floor when detected
+
+
+
+
+
+
+
+
+
+
+moving object on x axis collision potential solution: disable all of it's collision and rework it on the update function for the interactible instead of wall, this include 
+1. displacing player out of the block in one of the direction depending on where the player comes from/what direction the object is going, 
+2. moving the player along with the floor when it's moving, and still give the player inertia after they jump(this implies reworking the entire movement system for the x axis)
+
+
+mapmaking idea: on the right would be the menu for choosing the tileset, and the tiles, as well as objects or enemy, on the focus of tileset, it has been decided that tileset will not be an object and instead just a pointer for tileset to be drawn on the draw cycle.
+
+
+when placing a tile to the canvas, the program would do two things: drawing the tile to the canvas, and putting a data at the map array.
+
+
+bug: a platform object that can be jumped from below(no ceilling) still does wall collision(wait it shouldn't right?)
+
+other tile idea: tile can be only an image that needs to be drawn, but all of it must be passthrough because it will not be included in the collision check only the draw function, so there must be a transparent wall object to account for that
+
+map consist of 3, background, tiles, and object
+
+[explained]floor collindingY being set with wall.y - this.height instead of wall.y - wall.height:
+because some wall has a variation of height, it's not tiles, it has different width and height, so it only gonna work on ceiling instead of floor,
+
+1. background are static images that either positioned on the map or can follow the camera
+
+mario nes example: sky, bush, could
+
+2. tile are predefined objects that can placed anywhere, but has a limited set of object depending on the tileset, the objects 
+
+example: ground block, brick block
+
+3.
+
+on my javascript platformer, for the collision, make it so that the collisions is put on an array 
+that contains only the vertical strips of the blocks, and then make an array of vertical strips. 
+when loading the world, only load the strips from a couple of meters out of the screen, so it only 
+takes the strips from the blocks that are visible, and also a couple strips off screen, so not all is rendered. 
+if there's irregular sized block put there, there will be no problem other than the block dispawning 
+once the array is removed from the current list.
+
+
+
